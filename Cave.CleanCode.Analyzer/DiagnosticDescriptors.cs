@@ -50,4 +50,15 @@ public static class DiagnosticDescriptors
         category: DiagnosticCategories.Naming,
         defaultSeverity: DiagnosticSeverity.Warning,
         isEnabledByDefault: true);
+    
+    /// <summary>
+    /// Einrückungen ohne Klammern bei if/else/for/while sind nicht erlaubt.
+    /// </summary>
+    public static readonly DiagnosticDescriptor IndentationWithoutBracesRule = new(
+        id: "CC0005",
+        title: "Einrückungen ohne Klammern sind nicht erlaubt",
+        messageFormat: "Das Statement ist eingerückt, enthält aber keine Klammern",
+        category: DiagnosticCategories.Design,
+        defaultSeverity: DiagnosticSeverity.Warning,
+        isEnabledByDefault: true);
 }
